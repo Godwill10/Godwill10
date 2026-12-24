@@ -13,7 +13,20 @@ Previously, I worked in Technical Services building Java and Angular application
 - **Collaboration:** Agile/Scrum, Jira (PACT), product planning
 - **Exploring:** Applied AI and scalable system design
 
-## Featured projects
+## Highlighted project — AGM Band Manager
+
+**My flagship project:** a mobile-first worship-team management application designed to streamline the day-to-day coordination of musicians, vocalists, and ministry leaders.
+
+- **Team coordination:** service and rehearsal schedules, assignments, attendance, and notifications.
+- **Music planning:** song library, set lists, song keys, and shareable PDF exports.
+- **Administration:** team management, communications, reports, and analytics.
+- **Technology:** mobile-friendly web application with Firebase integration and progressive web app features.
+
+This project brings together full-stack product development, practical workflow design, and my passion for music and ministry. The source repository is not currently linked publicly.
+
+## Other featured projects
+
+- **[Agentic AI Data Import Validator](https://github.com/Godwill10/agentic-ai-data-import-validator)** — policy-controlled data ingestion, validation, reconciliation, human review, and automated security testing.
 
 - **[Study Matchmaker](https://github.com/Godwill10/Study-Matchmaker)** — full-stack study-partner matching platform built with Spring Boot, React, PostgreSQL, and JWT authentication.
 - **[AWS Infrastructure Automation](https://github.com/Godwill10/AWS-Infrastructure-Automation)** — Terraform infrastructure with a multi-AZ network, EC2 web tier, and private RDS database.
