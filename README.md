@@ -24,6 +24,6 @@ Previously, I worked in Technical Services building Java and Angular application
 
 ## Beyond the code
 
-I'm pursuing an **M.S. in Software Engineering at the University of St. Thomas**, with a focus on AI. I enjoy building reliable products, learning new technologies, and collaborating with teams to turn ideas into useful software.
+I completed my **M.S. in Software Engineering at the University of St. Thomas** in December 2026, with a focus on AI. I enjoy building reliable products, learning new technologies, and collaborating with teams to turn ideas into useful software.
 
 Let's connect about product engineering, cloud architecture, data engineering, and applied AI.
