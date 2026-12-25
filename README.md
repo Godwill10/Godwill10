@@ -1,5 +1,7 @@
 # Hi, I'm Godwill Afolabi 👋
 
+**[Visit my software engineering portfolio](https://godwill-afolabi-portfolio.vercel.app)**
+
 I'm a **Software Engineer I at Infinite Campus**, working on the **Stores and Activities** product development team. I help build and maintain K–12 software experiences, including **Activity Registration** and **School Store**. My team's work spans portal views, activity pre-approval workflows, roll-forward processes, and delivering product improvements through quarterly planning and Agile sprints.
 
 Previously, I worked in Technical Services building Java and Angular applications, SQL integrations, reports, and custom solutions for school districts. I enjoy solving practical problems across the full stack and building software that makes complex workflows easier to use.
